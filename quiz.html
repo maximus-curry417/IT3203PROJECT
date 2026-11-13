@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Programming Languages Knowledge Quiz</title>
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+     <header>
+            <h1>Quiz</h1>
+    <nav>
+            <a href="index.html">Home</a>
+            <a href="python-info.html">Python</a>
+            <a href="java-info.html">Java</a>
+            <a href="javascript-info.html">JavaScript</a>
+            <a href="java-vs-javascript-info.html">Java vs JavaScript</a>
+            <a href="html-info.html">HTML</a>
+            <a href="css-info.html">CSS</a>
+            <a href="html-css-javascript-info.html">How HTML, CSS, and JavaScript Work Together</a>
+            <a href="key-words.html">Key Words</a>
+    </nav>
+
+        </header>
+
+  <main class="container">
+
+    <h1>Programming Languages Knowledge Quiz</h1>
+
+    <p class="intro">
+
+      Answer all 10 questions using the information from the Programming Languages
+
+      Research Project presentation. You have 10 minutes. Each question is worth
+
+      10 points, and 70 points are required to pass.
+
+    </p>
+
+ 
+
+    <div class="status-bar">
+
+      <span>Time remaining: <span id="timer">10:00</span></span>
+
+      <span>Questions: 10 | Total: 100 points</span>
+
+    </div>
+
+ 
+
+    <form id="quizForm">
+
+      <fieldset>
+
+        <legend>Question 1 — Fill in the blank (10 points)</legend>
+
+        <p class="question-text">
+
+          A programming language acts as a __________ between computer binary
+
+          and human language.
+
+        </p>
+
+        <input type="text" id="q1" name="q1" autocomplete="off"
+
+               aria-label="Answer to question 1">
+
+      </fieldset>
+
+ 
+
+      <fieldset>
+
+        <legend>Question 2 — Fill in the blank (10 points)</legend>
+
+        <p class="question-text">
+
+          Who created Python, which was first released in 1991?
+
+        </p>
+
+        <input type="text" id="q2" name="q2" autocomplete="off"
+
+               aria-label="Answer to question 2">
+
+      </fieldset>
+
+ 
+
+      <fieldset>
+
+        <legend>Question 3 — Multiple choice (10 points)</legend>
+
+        <p class="question-text">Which statement best describes frontend and backend development?</p>
+
+        <label class="option"><input type="radio" name="q3" value="a"> Frontend handles only databases; backend controls page colors.</label>
+
+        <label class="option"><input type="radio" name="q3" value="b"> Frontend is what users see and interact with; backend handles unseen operations and data.</label>
+
+        <label class="option"><input type="radio" name="q3" value="c"> Frontend and backend mean exactly the same thing.</label>
+
+        <label class="option"><input type="radio" name="q3" value="d"> Backend is the part of a website that users always see.</label>
+
+      </fieldset>
+
+ 
+
+      <fieldset>
+
+        <legend>Question 4 — Multiple choice (10 points)</legend>
+
+        <p class="question-text">Who created JavaScript, and in what year was it created?</p>
+
+        <label class="option"><input type="radio" name="q4" value="a"> Guido van Rossum, 1991</label>
+
+        <label class="option"><input type="radio" name="q4" value="b"> James Gosling, 1995</label>
+
+        <label class="option"><input type="radio" name="q4" value="c"> Brendan Eich, 1995</label>
+
+        <label class="option"><input type="radio" name="q4" value="d"> Tim Berners-Lee, 1994</label>
+
+      </fieldset>
+
+ 
+
+      <fieldset>
+
+        <legend>Question 5 — Multiple choice (10 points)</legend>
+
+        <p class="question-text">What is the role of the Java Virtual Machine (JVM), according to the presentation?</p>
+
+        <label class="option"><input type="radio" name="q5" value="a"> It styles HTML pages.</label>
+
+        <label class="option"><input type="radio" name="q5" value="b"> It creates JavaScript browser APIs.</label>
+
+        <label class="option"><input type="radio" name="q5" value="c"> It reads and executes Java bytecode on different systems.</label>
+
+        <label class="option"><input type="radio" name="q5" value="d"> It replaces the need for a compiler.</label>
+
+      </fieldset>
+
+ 
+
+      <fieldset>
+
+        <legend>Question 6 — Select all that apply (10 points)</legend>
+
+        <p class="question-text">
+
+          Which uses of Python are identified in the presentation? Select every correct answer.
+
+        </p>
+
+        <label class="option"><input type="checkbox" name="q6" value="a"> Web development and software development</label>
+
+        <label class="option"><input type="checkbox" name="q6" value="b"> Data analysis</label>
+
+        <label class="option"><input type="checkbox" name="q6" value="c"> Task automation</label>
+
+        <label class="option"><input type="checkbox" name="q6" value="d"> Game development using Pygame</label>
+
+        <label class="option"><input type="checkbox" name="q6" value="e"> Mathematics</label>
+
+        <label class="option"><input type="checkbox" name="q6" value="f"> Designing computer processors</label>
+
+      </fieldset>
+
+ 
+
+      <fieldset>
+
+        <legend>Question 7 — Multiple choice (10 points)</legend>
+
+        <p class="question-text">What is the main purpose of HTML?</p>
+
+        <label class="option"><input type="radio" name="q7" value="a"> It structures web pages and defines their content.</label>
+
+        <label class="option"><input type="radio" name="q7" value="b"> It controls only animations and transitions.</label>
+
+        <label class="option"><input type="radio" name="q7" value="c"> It runs the computer's operating system.</label>
+
+        <label class="option"><input type="radio" name="q7" value="d"> It replaces JavaScript and CSS.</label>
+
+      </fieldset>
+
+ 
+
+      <fieldset>
+
+        <legend>Question 8 — Multiple choice (10 points)</legend>
+
+        <p class="question-text">What does CSS do?</p>
+
+        <label class="option"><input type="radio" name="q8" value="a"> It stores website user accounts.</label>
+
+        <label class="option"><input type="radio" name="q8" value="b"> It styles HTML pages, including colors, fonts, and layouts.</label>
+
+        <label class="option"><input type="radio" name="q8" value="c"> It compiles Java into bytecode.</label>
+
+        <label class="option"><input type="radio" name="q8" value="d"> It is the binary language used by processors.</label>
+
+      </fieldset>
+
+ 
+
+      <fieldset>
+
+        <legend>Question 9 — Multiple choice (10 points)</legend>
+
+        <p class="question-text">Which statement correctly compares Java and JavaScript as described in the presentation?</p>
+
+        <label class="option"><input type="radio" name="q9" value="a"> They are the same language with different names.</label>
+
+        <label class="option"><input type="radio" name="q9" value="b"> Java is prototype-based, while JavaScript uses the JVM.</label>
+
+        <label class="option"><input type="radio" name="q9" value="c"> Java is class-based and uses bytecode/JVM; JavaScript is prototype-based and commonly runs in browsers.</label>
+
+        <label class="option"><input type="radio" name="q9" value="d"> JavaScript requires the JVM, while Java runs only in browsers.</label>
+
+      </fieldset>
+
+ 
+
+      <fieldset>
+
+        <legend>Question 10 — Multiple choice (10 points)</legend>
+
+        <p class="question-text">In the presentation's “three-layer cake” analogy, what does each layer represent?</p>
+
+        <label class="option"><input type="radio" name="q10" value="a"> HTML adds animation, CSS stores data, and JavaScript creates page structure.</label>
+
+        <label class="option"><input type="radio" name="q10" value="b"> HTML structures content, CSS controls presentation, and JavaScript adds dynamic behavior.</label>
+
+        <label class="option"><input type="radio" name="q10" value="c"> HTML handles databases, CSS runs servers, and JavaScript replaces the browser.</label>
+
+        <label class="option"><input type="radio" name="q10" value="d"> All three languages perform the same function.</label>
+
+      </fieldset>
+
+ 
+
+      <button type="submit" id="submitButton">Submit Quiz</button>
+
+      <button type="button" class="secondary" id="resetButton">Reset Quiz</button>
+
+    </form>
+
+ 
+
+    <section id="results" aria-live="polite">
+
+      <h2>Your Results</h2>
+
+      <p id="scoreLine"></p>
+
+      <p id="statusLine"></p>
+
+      <p id="completionLine"></p>
+
+      <p id="timeSpentLine"></p>
+
+      <div id="questionFeedback"></div>
+
+    </section>
+
+  </main>
+
+ 
+
+  <script>
+
+    const TOTAL_SECONDS = 10 * 60;
+
+    const PASSING_SCORE = 70;
+
+ 
+
+    const answers = {
+
+      q1: ["bridge"],
+
+      q2: ["guido van rossum"],
+
+      q3: "b",
+
+      q4: "c",
+
+      q5: "c",
+
+      q6: ["a", "b", "c", "d", "e"],
+
+      q7: "a",
+
+      q8: "b",
+
+      q9: "c",
+
+      q10: "b"
+
+    };
+
+ 
+
+    const correctLabel = {
+
+      q1: "bridge",
+
+      q2: "Guido van Rossum",
+
+      q3: "Frontend displays and handles user interaction; backend handles unseen operations and data.",
+
+      q4: "Brendan Eich, 1995.",
+
+      q5: "The JVM reads and executes Java bytecode across different systems.",
+
+      q6: "Web/software development, data analysis, task automation, Pygame game development, and mathematics.",
+
+      q7: "HTML structures web pages and defines their content.",
+
+      q8: "CSS styles HTML pages, including colors, fonts, and layouts.",
+
+      q9: "Java is class-based and uses bytecode/JVM; JavaScript is prototype-based and commonly runs in browsers.",
+
+      q10: "HTML structures content, CSS controls presentation, and JavaScript adds dynamic behavior."
+
+    };
+
+ 
+
+    const explanations = {
+
+      q1: "The presentation describes programming languages as a bridge between computer binary and human language.",
+
+      q2: "The presentation identifies Guido van Rossum as Python's creator and 1991 as its first release year.",
+
+      q3: "Frontend is what users see and interact with. Backend handles operations and data that users do not directly see.",
+
+      q4: "The presentation identifies Brendan Eich as JavaScript's creator in 1995.",
+
+      q5: "Java is compiled into bytecode, which the JVM reads and executes.",
+
+      q6: "The presentation lists web/software development, data analysis, task automation, Pygame game development, and mathematics as Python uses.",
+
+      q7: "HTML (HyperText Markup Language) structures web pages and their content.",
+
+      q8: "CSS (Cascading Style Sheets) describes how HTML pages are displayed.",
+
+      q9: "The presentation contrasts Java's class-based bytecode/JVM approach with JavaScript's prototype-based browser use.",
+
+      q10: "The three layers are HTML for structure, CSS for styling, and JavaScript for dynamic content and interactivity."
+
+    };
+
+ 
+
+    const form = document.getElementById("quizForm");
+
+    const timerDisplay = document.getElementById("timer");
+
+    const results = document.getElementById("results");
+
+    let secondsRemaining = TOTAL_SECONDS;
+
+    let timerInterval = null;
+
+    let quizFinished = false;
+
+    let startTime = Date.now();
+
+ 
+
+    function formatTime(totalSeconds) {
+
+      const minutes = Math.floor(totalSeconds / 60);
+
+      const seconds = totalSeconds % 60;
+
+      return `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+
+    }
+
+ 
+
+    function startTimer() {
+
+      timerDisplay.textContent = formatTime(secondsRemaining);
+
+      timerInterval = setInterval(() => {
+
+        secondsRemaining--;
+
+        timerDisplay.textContent = formatTime(secondsRemaining);
+
+ 
+
+        if (secondsRemaining <= 0) {
+
+          clearInterval(timerInterval);
+
+          finishQuiz(true);
+
+        }
+
+      }, 1000);
+
+    }
+
+ 
+
+    function getSelectedRadio(questionName) {
+
+      const selected = form.querySelector(`input[name="${questionName}"]:checked`);
+
+      return selected ? selected.value : "";
+
+    }
+
+ 
+
+    function normalizeText(value) {
+
+      return value.trim().toLowerCase().replace(/\s+/g, " ");
+
+    }
+
+ 
+
+    function arraysMatch(actual, expected) {
+
+      if (actual.length !== expected.length) return false;
+
+      const actualSorted = [...actual].sort();
+
+      const expectedSorted = [...expected].sort();
+
+      return actualSorted.every((value, index) => value === expectedSorted[index]);
+
+    }
+
+ 
+
+    function checkQuestion(questionName) {
+
+      if (questionName === "q1" || questionName === "q2") {
+
+        const entered = normalizeText(document.getElementById(questionName).value);
+
+        return answers[questionName].includes(entered);
+
+      }
+
+ 
+
+      if (questionName === "q6") {
+
+        const selected = Array.from(
+
+          form.querySelectorAll('input[name="q6"]:checked')
+
+        ).map(input => input.value);
+
+        return arraysMatch(selected, answers.q6);
+
+      }
+
+ 
+
+      return getSelectedRadio(questionName) === answers[questionName];
+
+    }
+
+ 
+
+    function finishQuiz(timeExpired = false) {
+
+      if (quizFinished) return;
+
+      quizFinished = true;
+
+      clearInterval(timerInterval);
+
+ 
+
+      let score = 0;
+
+      const feedback = document.getElementById("questionFeedback");
+
+      feedback.innerHTML = "";
+
+ 
+
+      for (let number = 1; number <= 10; number++) {
+
+        const questionName = `q${number}`;
+
+        const isCorrect = checkQuestion(questionName);
+
+        if (isCorrect) score += 10;
+
+ 
+
+        const article = document.createElement("div");
+
+        article.className = "question-result";
+
+ 
+
+        const result = document.createElement("p");
+
+        result.className = isCorrect ? "correct" : "incorrect";
+
+        result.textContent = `Question ${number}: ${isCorrect ? "Correct (+10 points)" : "Incorrect (0 points)"}`;
+
+ 
+
+        const correctAnswer = document.createElement("p");
+
+        correctAnswer.textContent = `Correct answer: ${correctLabel[questionName]}`;
+
+ 
+
+        const explanation = document.createElement("p");
+
+        explanation.textContent = `Explanation: ${explanations[questionName]}`;
+
+ 
+
+        article.append(result, correctAnswer, explanation);
+
+        feedback.appendChild(article);
+
+      }
+
+ 
+
+      const elapsedSeconds = TOTAL_SECONDS - secondsRemaining;
+
+      const completedAt = new Date().toLocaleString();
+
+ 
+
+      document.getElementById("scoreLine").textContent = `Total score: ${score} / 100 (${score}%)`;
+
+      const statusLine = document.getElementById("statusLine");
+
+      statusLine.textContent = score >= PASSING_SCORE ? "Result: PASS" : "Result: FAIL";
+
+      statusLine.className = score >= PASSING_SCORE ? "pass" : "fail";
+
+ 
+
+      document.getElementById("completionLine").textContent =
+
+        `Completion date and time: ${completedAt}${timeExpired ? " (time expired; quiz submitted automatically)" : ""}`;
+
+      document.getElementById("timeSpentLine").textContent =
+
+        `Time spent: ${formatTime(elapsedSeconds)}`;
+
+ 
+
+      results.style.display = "block";
+
+      document.getElementById("submitButton").disabled = true;
+
+      form.querySelectorAll("input").forEach(input => input.disabled = true);
+
+      results.scrollIntoView({ behavior: "smooth" });
+
+    }
+
+ 
+
+    form.addEventListener("submit", event => {
+
+      event.preventDefault();
+
+      finishQuiz(false);
+
+    });
+
+ 
+
+    document.getElementById("resetButton").addEventListener("click", () => {
+
+      clearInterval(timerInterval);
+
+      form.reset();
+
+      quizFinished = false;
+
+      secondsRemaining = TOTAL_SECONDS;
+
+      startTime = Date.now();
+
+      results.style.display = "none";
+
+      document.getElementById("scoreLine").textContent = "";
+
+      document.getElementById("statusLine").textContent = "";
+
+      document.getElementById("completionLine").textContent = "";
+
+      document.getElementById("timeSpentLine").textContent = "";
+
+      document.getElementById("questionFeedback").innerHTML = "";
+
+      document.getElementById("submitButton").disabled = false;
+
+      form.querySelectorAll("input").forEach(input => input.disabled = false);
+
+      startTimer();
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+
+    });
+
+ 
+
+    startTimer();
+
+  </script>
+
+</body>
+
+</html>
